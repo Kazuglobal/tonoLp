@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(npx react-router:*)",
+      "Bash(npx expo:*)",
+      "Bash(dir node_modules.bin)",
+      "Bash(npm install:*)",
+      "Bash(npx @react-router/dev@latest:*)",
+      "Bash(npx vite:*)",
+      "Bash(rm:*)",
+      "Bash(npm cache clean:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
